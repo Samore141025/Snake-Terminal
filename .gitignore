@@ -1,5 +1,3 @@
 __pycache__/
-*.py[cod]
-*$py.class
-highscore.txt
-*.zip
+*.pyc
+highscore.json
